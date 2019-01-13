@@ -13,6 +13,7 @@ Want to contribute? Thanks! Use the [[Requirements Template | requirements-templ
 **Requirements Documents:**
 
 * [[Server Requirements | server-requirements]]
+* [[Navigation Requirements | navigation-requirements]]
 
 ## User Stories
 Please use the User Story Template to submit user stories and link them here.
