@@ -12,3 +12,5 @@ Web accessibility requirements. Here are a few requirements based on the WCAG 2 
 * Provide ways to help users navigate, find content, and determine where they are. (Guideline 2.4 Navigable, also see Navigation Requirements).
 * Make Web pages appear and operate in predictable ways (Guideline 3.2 Predictable). All pages of the website deal with poetry.
 * All pages should be able to be interpreted with current or future gadgets. (Guideline 4.1 Compatible).
+
+**Reference:** [WCAG 2.1](https://www.w3.org/TR/WCAG21/)
