@@ -1,4 +1,4 @@
-**Requirement Set Name:** Accessibility
+**Requirement Set Name:** Web Accessibility
 
 **Description:**
 Web accessibility requirements. Here are a few requirements based on the WCAG 2 guidelines. Requirements presented below pertain to the content of the web page. Some requirements, such as time-based media and so forth, will not be included due to the nature of the project.
