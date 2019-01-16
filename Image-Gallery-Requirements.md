@@ -1,4 +1,4 @@
-## Requirement Set Name: 
+## Requirement Set Name:
 Image Galleries
 
 ## Description: 
