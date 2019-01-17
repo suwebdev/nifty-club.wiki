@@ -1,7 +1,7 @@
 **Requirement Set Name:** Content Presentation (text, image, video, etc.)
 
 **Description:**
-These are the requirements that every user must follow for posting your favorite poems on the PDG Poetry Product website.
+These are the requirements that every user must follow for posting their favorite poems on the PDG Poetry Product website.
 
 **Requirements**
 * The user will use a standard typeface that is clean and easy to read. Twelve-point Times New Roman is the recommended choice.
