@@ -1,4 +1,4 @@
-**Story:** As a User, I want to be able to search for poems by title, author, or category, so that I can find specific poems or poems that I am interested in.
+**Story:** As a User, I want to be able to search for poems by title, author, or category, so that I can find specific poems or poems that I might be interested in.
 
 **Estimated Size:** size
 
