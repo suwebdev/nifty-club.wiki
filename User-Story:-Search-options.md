@@ -4,6 +4,6 @@
 
 **Acceptance Criteria:**
 
-* User can enter a name or word into a search bar to search for poems by author or title. 
-* When a word or name is entered into the search bar all matching documents in the database will be returned as a list of links to each poem.
+* User can enter a name into a "Search by author" bar to find poems by author. 
+* User can enter a word or phrase into a "Search by title" bar to find poems by title.
 * User can search from a list of category links which will provide lists of poems pertaining to each category.
