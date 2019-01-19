@@ -23,3 +23,4 @@ __**User Stories**
 - [User Story: Text Alternatives to Non Text Content](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Text-Alternatives-to-Non-Text-Content)
 - [User Story: View Public Website](https://github.com/suwebdev/nifty-club/wiki/User-Story:-View-Public-Website)
 - [User Story: Voting Likes for Poem](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Voting-Likes-for-Poem)
+- [User Story: User Management] (https://github.com/suwebdev/nifty-club/wiki/User-Story:-User-Management)
