@@ -3,4 +3,4 @@
 **Estimated Size:** size
 
 **Acceptance Criteria:**
-* Alt-tags will be required of all non text content, such as images.
+* All non text content, such as images, will require alt-tags.
