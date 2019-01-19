@@ -15,6 +15,7 @@ __**[Requirements](https://github.com/suwebdev/nifty-club/wiki/Requirements)**
 __**User Stories**
 - [User Story: Flashing Content](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Flashing-Content)
 - [User Story: Responsive Pages](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Responsive-Pages)
-- [User Story: Search Options](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Search-options)
 - [User Story: Text Alternatives](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Text-Alternatives-to-Non-Text-Content)
+- [User Story: Search Options](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Search-options)
+- [User Story: Accessibility, Content Presentation, Navigation, User Features] (https://github.com/suwebdev/nifty-club/wiki/User-Stories:-Accessibility,-Content-Presentation,-Navigation,-User-features)
 - [User Story: View Public Website](https://github.com/suwebdev/nifty-club/wiki/User-Story:-View-Public-Website)
