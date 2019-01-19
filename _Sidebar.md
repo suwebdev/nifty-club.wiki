@@ -13,12 +13,12 @@ __**[Requirements](https://github.com/suwebdev/nifty-club/wiki/Requirements)**
 - [Server Requirements](https://github.com/suwebdev/nifty-club/wiki/Server-Requirements)
 
 __**User Stories**
+- [User Story: Accessibility, Content Presentation, Navigation, User Features](https://github.com/suwebdev/nifty-club/wiki/User-Stories:-Accessibility,-Content-Presentation,-Navigation,-User-features)
 - [User Story: Feedback and Suggestions](https://github.com/suwebdev/nifty-club/wiki/User-Story:--Feedback-and-Suggestions)
 - [User Story: Flashing Content](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Flashing-Content)
 - [User Story: Responsive Pages](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Responsive-Pages)
 - [User Story: Saving Content](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Saving-Content)
 - [User Story: Search Options](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Search-options)
 - [User Story: Text Alternatives to Non Text Content](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Text-Alternatives-to-Non-Text-Content)
-- [User Story: Accessibility, Content Presentation, Navigation, User Features](https://github.com/suwebdev/nifty-club/wiki/User-Stories:-Accessibility,-Content-Presentation,-Navigation,-User-features)
 - [User Story: View Public Website](https://github.com/suwebdev/nifty-club/wiki/User-Story:-View-Public-Website)
 - [User Story: Voting Likes for Poem](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Voting-Likes-for-Poem)
