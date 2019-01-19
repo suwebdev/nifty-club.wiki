@@ -14,6 +14,7 @@ __**[Requirements](https://github.com/suwebdev/nifty-club/wiki/Requirements)**
 
 __**User Stories**
 - [User Story: Accessibility, Content Presentation, Navigation, User Features](https://github.com/suwebdev/nifty-club/wiki/User-Stories:-Accessibility,-Content-Presentation,-Navigation,-User-features)
+- [User Story: Community Poem Page](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Community-Poem-Page)
 - [User Story: Feedback and Suggestions](https://github.com/suwebdev/nifty-club/wiki/User-Story:--Feedback-and-Suggestions)
 - [User Story: Flashing Content](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Flashing-Content)
 - [User Story: Responsive Pages](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Responsive-Pages)
