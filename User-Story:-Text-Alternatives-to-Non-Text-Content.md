@@ -3,4 +3,4 @@
 **Estimated Size:** size
 
 **Acceptance Criteria:**
-* Add alt-tags to all non text content, such as images.
+* Alt-tags will be required of all non text content, such as images.
