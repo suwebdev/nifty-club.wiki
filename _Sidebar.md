@@ -21,3 +21,4 @@ __**User Stories**
 - [User Story: Search Options](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Search-options)
 - [User Story: Accessibility, Content Presentation, Navigation, User Features](https://github.com/suwebdev/nifty-club/wiki/User-Stories:-Accessibility,-Content-Presentation,-Navigation,-User-features)
 - [User Story: View Public Website](https://github.com/suwebdev/nifty-club/wiki/User-Story:-View-Public-Website)
+- [User Story: Voting Likes for Poem](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Voting-Likes-for-Poem)
