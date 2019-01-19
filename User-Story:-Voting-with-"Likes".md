@@ -1,4 +1,4 @@
-**Story:** As an aspiring poet, I want to be able to like poems as a way of showing my appreciation. But I do not necessarily want to save these poems to my account.
+**Story:** As an aspiring poet, I want to be able to like poems as a way of showing my appreciation.
 
 **Estimated Size:** md
 
