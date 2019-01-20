@@ -26,3 +26,4 @@ __**User Stories**
 - [User Story: Inappropriate Content Removal](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Inappropriate-Content-Removal)
 - [User Story: Sharing](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Sharing)
 - [User Story: Forgotten User name or Password](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Forgotten-Username-or-Password)
+- [User Story: Poet Tags](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Poet-Tags)
