@@ -24,3 +24,4 @@ __**User Stories**
 - [User Story: Voting Likes for Poem](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Voting-Likes-for-Poem)
 - [User Story: User Management](https://github.com/suwebdev/nifty-club/wiki/User-Story:-User-Management)
 - [User Story: Inappropriate Content Removal](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Inappropriate-Content-Removal)
+- [User Story: Sharing](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Sharing)
