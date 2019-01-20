@@ -4,3 +4,4 @@
 
 **Acceptance Criteria:**
 * All non text content, such as images, will require alt-tags.
+* Alt-tags should be descriptive of the non text content.
