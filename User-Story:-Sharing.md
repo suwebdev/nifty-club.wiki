@@ -5,4 +5,4 @@
 **Acceptance Criteria:**
 
 * Each poem page will have buttons for sharing via social media.
-* Each poem page will have a button for sharing a link to the page.
+* Each poem page will have a buttons for sharing a link to the page via text or email.
