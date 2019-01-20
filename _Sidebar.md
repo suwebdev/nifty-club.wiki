@@ -27,4 +27,4 @@ __**User Stories**
 - [User Story: Sharing](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Sharing)
 - [User Story: Forgotten User name or Password](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Forgotten-Username-or-Password)
 - [User Story: Poet Tags](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Poet-Tags)
-- [User Story: Automatic Audio and Video Content] (https://github.com/suwebdev/nifty-club/wiki/User-Story:-Automatic-Audio-Video-Content)
+- [User Story: Automatic Audio and Video Content](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Automatic-Audio-Video-Content)
