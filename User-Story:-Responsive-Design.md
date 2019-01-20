@@ -3,4 +3,5 @@
 **Estimated size**: size
 
 **Acceptance Criteria:**
-* Make sure all pages are responsive
+* Each page should alter layout according to user's screen size.
+* Each page should be flexible for desktop, tablet and phone.
