@@ -17,7 +17,7 @@ __**User Stories**
 - [User Story: Community Poem Page](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Community-Poem-Page)
 - [User Story: Feedback and Suggestions](https://github.com/suwebdev/nifty-club/wiki/User-Story:--Feedback-and-Suggestions)
 - [User Story: Flashing Content](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Flashing-Content)
-- [User Story: Responsive Pages](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Responsive-Pages)
+- [User Story: Responsive Design](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Responsive-Design)
 - [User Story: Saving Content](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Saving-Content)
 - [User Story: Text Alternatives to Non Text Content](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Text-Alternatives-to-Non-Text-Content)
 - [User Story: View Public Website](https://github.com/suwebdev/nifty-club/wiki/User-Story:-View-Public-Website)
