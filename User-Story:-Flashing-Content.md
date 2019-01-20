@@ -3,5 +3,5 @@
 **Estimated Size:** size
 
 **Acceptance Criteria:**
-* Page does not contain anything that blinks faster than three times per second.
+* Page does not contain anything that blinks more than three times per second.
 * Animation can be disabled. 
