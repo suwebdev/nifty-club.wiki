@@ -1,7 +1,8 @@
-**Story:** As a user, I want a simple yet stylish layout as opposed to bright colors and lot of flashes to decrease the chance of seizures and other physical reactions.
+**Story:** As a user who is prone to seizures, i want to be able to log in and enjoy poetry without getting distracted by bright colors and lot of flashes which would distract me from the poetry and increase the likely-hood of me getting a seizure.
 
 **Estimated Size:** size
 
 **Acceptance Criteria:**
 * Page does not contain anything that blinks more than three times per second.
 * Animation can be disabled. 
+* No bright, obnoxious colors.
