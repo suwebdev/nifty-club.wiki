@@ -1,4 +1,4 @@
-**Story:** As a user who is prone to seizures, i want to be able to log in and enjoy poetry without getting distracted by bright colors and lot of flashes which would distract me from the poetry and increase the likely-hood of me getting a seizure.
+**Story:** As a user who is prone to seizures, I want to be able to log in and enjoy poetry without getting distracted by bright colors and lot of flashes so that a seizure wont be triggered.
 
 **Estimated Size:** size
 
