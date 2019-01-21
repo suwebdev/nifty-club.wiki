@@ -1,4 +1,4 @@
-**Story:** As a user, I do not like opening a page and automatically hearing audio or seeing video without my consent.
+**Story:** As a user, I do not like it when I log into a page and Audio or Video content automatically starts playing.
 
 **Estimated size:**
 
