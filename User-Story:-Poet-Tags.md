@@ -1,7 +1,7 @@
-**Story:** As a user, I want quick access to more work from a poet after reading their poem.
+**Story:** As a user, after enjoying a poem I want an quick and easy way to access more of the poets work.
 
 **Estimated Size:**
 
 **Acceptance Criteria:**
-* Each poet's name is a link to a page with more of that poet's poems.
-* List of poet's poems is based on what is currently available on the website.
+* Underneath the poem will be a link to a page listing all of the poet's available work.
+* The list of the poet's poems will be based on what is currently available on the website.
