@@ -1,4 +1,4 @@
-**Story:** As a user, I do not like it when I log into a page and Audio or Video content automatically starts playing.
+**Story:** As a user, I want the option to turn on and off audio and video content so I am not rushing to find the off button.
 
 **Estimated size:**
 
