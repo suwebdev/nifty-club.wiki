@@ -1,4 +1,4 @@
-**Story:** As a user, after enjoying a poem I want an quick and easy way to access more of the poets work.
+**Story:** As a user, after enjoying a poem I want a clickable link to a page listing more of the poets work so that I can enjoy more of their poems.
 
 **Estimated Size:**
 
