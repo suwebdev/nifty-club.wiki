@@ -1,4 +1,4 @@
-**Story:** As a user, I want a literary magazine dedicated to poetry so that I can read them on a desktop or mobile device.
+**Story:** As a user, I want a literary magazine that looks great on both the desktop and mobile device.
 
 **Estimated size**: size
 
