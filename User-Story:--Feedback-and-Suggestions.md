@@ -1,4 +1,4 @@
-**Story:** As a Site Admin, I want to give users the ability to provide feedback and suggestions so that we can continue to improve our website.
+**Story:** As a logged-in user, I want to give users the ability to provide feedback and suggestions so that we can continue to improve our website.
 
 **Estimated Size:** sm
 
