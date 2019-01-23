@@ -1,4 +1,4 @@
-**Story:** As a user who is interested in exploring poetry, I want to save poems that I like, so that I can reference them when I need them.
+**Story:** As a logged-in user who is interested in exploring poetry, I want to save poems that I like, so that I can reference them when I need them.
 
 **Estimated Size:** Lg
 
