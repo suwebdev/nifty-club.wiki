@@ -1,4 +1,4 @@
-**Story:** As an aspiring poet, I want to be able to like poems as a way of showing my appreciation.
+**Story:** As logged-in user, I want to be able to like poems as a way of showing my appreciation.
 
 **Estimated Size:** md
 
