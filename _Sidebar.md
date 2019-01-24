@@ -13,7 +13,6 @@ __**[Requirements](https://github.com/suwebdev/nifty-club/wiki/Requirements)**
 - [Server Requirements](https://github.com/suwebdev/nifty-club/wiki/Server-Requirements)
 
 __**User Stories**
-- [User Story: Accessibility, Content Presentation, Navigation, User Features](https://github.com/suwebdev/nifty-club/wiki/User-Stories:-Accessibility,-Content-Presentation,-Navigation,-User-features)
 - [User Story: Automatic Audio and Video Content](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Automatic-Audio-and-Video-Content)
 - [User Story: Community Poem Page](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Community-Poem-Page)
 - [User Story: Feedback and Suggestions](https://github.com/suwebdev/nifty-club/wiki/User-Story:--Feedback-and-Suggestions)
