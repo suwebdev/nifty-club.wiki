@@ -1,6 +1,6 @@
 **Story:** As a Poetry Enthusiast, I want to be able to share great poems from the site so that others can view them on their phone or computer.
 
-**Estimated Size:** sm
+**Estimated Size:** sm (DS), sm (DB)
 
 **Acceptance Criteria:**
 
