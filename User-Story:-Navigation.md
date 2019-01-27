@@ -1,8 +1,10 @@
-As a **PDG Poetry registered user**, I want the ability to **edit or remove a guest or registered users’ comment**, so that I can easily **remove spam or negative posts.**
+As a **student**, I want to **find poetry by a specific genre**, so that I can filter out poems and only read those **relevant** to my English literature assignment.
 
-**Estimated Size:** To be determined during the designing phase
+**Estimated Size:** xl
 
 **Acceptance Criteria:**
 
-* Functionality for admins to remove any comments from the website
-* Allow registered users to flag comments or spam to notify admins to verify if a comment is relevant to the thread
+* A search function that accepts genre as a valid search query
+* The ability to filter out any search results returned to the User
+* A rating system to help the user see the most relevant search results based on their search criteria
+* The website should assist visitors and registered users to help users navigate the site
