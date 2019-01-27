@@ -1,6 +1,6 @@
 **Story:** As a Site Admin, I want a page that highlights all content uploaded by our users so that we can keep our online archive of poetry separate from site user contribution.
 
-**Estimated Size:** lg
+**Estimated Size:** sm
 
 **Acceptance Criteria:**
 
