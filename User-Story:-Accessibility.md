@@ -1,6 +1,6 @@
 As a **user with accessibility difficulties**, I want the ability to u**se PDG Poetry’s site with a screen reader**, so that I can **navigate the site and use search functionality** to find the poets I am interested in.
 
-**Estimated Size:** xl
+**Estimated Size:** xl, xl (DB)
 
 **Acceptance Criteria:**
 
