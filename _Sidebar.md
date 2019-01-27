@@ -13,7 +13,7 @@ __**[Requirements](https://github.com/suwebdev/nifty-club/wiki/Requirements)**
 - [Server Requirements](https://github.com/suwebdev/nifty-club/wiki/Server-Requirements)
 
 __**User Stories**
-- [User Story: Accessibility Functionality](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Accessibility)
+- [User Story: Accessibility](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Accessibility)
 - [User Story: Automatic Audio and Video Content](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Automatic-Audio-and-Video-Content)
 - [User Story: Community Poem Page](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Community-Poem-Page)
 - [User Story: Content Presentation](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Content-Presentation)
@@ -27,7 +27,7 @@ __**User Stories**
 - [User Story: Saving Content](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Saving-Content)
 - [User Story: Sharing](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Sharing)
 - [User Story: Text Alternatives to Non Text Content](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Text-Alternatives-to-Non-Text-Content)
-- [User Story: User Experience](https://github.com/suwebdev/nifty-club/wiki/User-Story:-User-features)
+- [User Story: User Features](https://github.com/suwebdev/nifty-club/wiki/User-Story:-User-features)
 - [User Story: User Management](https://github.com/suwebdev/nifty-club/wiki/User-Story:-User-Management)
 - [User Story: View Public Website](https://github.com/suwebdev/nifty-club/wiki/User-Story:-View-Public-Website)
 - [User Story: Voting Likes for Poem](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Voting-Likes-for-Poem)
