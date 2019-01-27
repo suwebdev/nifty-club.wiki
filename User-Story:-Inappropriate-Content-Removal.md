@@ -1,6 +1,6 @@
 **Story:** As an Admin, I want to be able to remove inappropriate content, so that offensive or inappropriate content does not interfere with Users' experience of the site.
 
-**Estimated Size:** tbd
+**Estimated Size:** xl
 
 **Acceptance Criteria:**
 
