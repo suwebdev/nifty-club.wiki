@@ -1,6 +1,6 @@
 **Story:** As an Admin, I want to be able to block or remove any User whose conduct impedes, interferes with or harms another User's experience with the site, so that the sight may retain integrity to the spirit of its mission.
 
-**Estimated Size:** tbd
+**Estimated Size:** xl
 
 **Acceptance Criteria:**
 * Site will have a "Code of Conduct" and "Terms of Use" Agreement for each User to agree to upon registration.
