@@ -1,6 +1,6 @@
 **Story:** As a logged-in user who is interested in exploring poetry, I want to save poems that I like, so that I can reference them when I need them.
 
-**Estimated Size:** xl
+**Estimated Size:** xl (DS), md (DB)
 
 **Acceptance Criteria:**
 
