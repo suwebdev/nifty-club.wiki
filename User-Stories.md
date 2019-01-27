@@ -1,4 +1,3 @@
-# **User Stories**
 * [Accessibility](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Accessibility)
 * [Automatic Audio and Video Content](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Automatic-Audio-and-Video-Content)
 * [Community Poem Page](https://github.com/suwebdev/nifty-club/wiki/User-Story:-Community-Poem-Page)
