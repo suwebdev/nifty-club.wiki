@@ -1,6 +1,6 @@
 As an **aspiring poet**, I want to **upload my own poems** to the website so that I can share my art with others for **starting a creative dialogue and feedback.**
 
-**Estimated Size:** md, md (DB)
+**Estimated Size:** md (DS), md (DB)
 
 **Acceptance Criteria:**
 
