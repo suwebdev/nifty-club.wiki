@@ -1,10 +1,9 @@
-As a **student**, I want to **find poetry by a specific genre**, so that I can filter out poems and only read those **relevant** to my English literature assignment.
+As a **user with accessibility difficulties**, I want the ability to u**se PDG Poetry’s site with a screen reader**, so that I can **navigate the site and use search functionality** to find the poets I am interested in.
 
-**Estimated Size:** To be determined during the designing phase
+**Estimated Size:** xl
 
 **Acceptance Criteria:**
 
-* A search function that accepts genre as a valid search query
-* The ability to filter out any search results returned to the User
-* A rating system to help the user see the most relevant search results based on their search criteria
-* The website should assist visitors and registered users to help users navigate the site
+* All posted images have appropriate alt tags, so a screen reader can describe the image to a user with accessibility 
+* Images must not interfere with text content
+* Text alternatives will be available for any non-text content and functional with headers, footers and search function
