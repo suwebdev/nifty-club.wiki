@@ -1,6 +1,6 @@
 **Story:** As a user, I want the option to turn on and off audio and video content so I am not rushing to find the off button.
 
-**Estimated size:** md (DS), md (DB) md (CC)
+**Estimated size:** md (DS), md (DB) md (CC) md (TG)
 
 **Acceptance Criteria:**
 * If a page has audio or video, it will not automatically play when a User opens the page.
