@@ -1,6 +1,6 @@
 **Story:** As a logged-in user, I want to give users the ability to provide feedback and suggestions so that we can continue to improve our website.
 
-**Estimated Size:** md (DS), md (DB), md (CC)
+**Estimated Size:** md (DS), md (DB), md (CC), md (TG)
 
 **Acceptance Criteria:**
 
