@@ -1,6 +1,6 @@
 As a **student**, I want to **find poetry by a specific genre**, so that I can filter out poems and only read those **relevant** to my English literature assignment.
 
-**Estimated Size:** xl (DS), xl (DB), xl (CC)
+**Estimated Size:** xl (DS), xl (DB), xl (CC), lg (TG)
 
 **Acceptance Criteria:**
 
