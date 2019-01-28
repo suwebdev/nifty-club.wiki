@@ -1,6 +1,6 @@
 **Story:** As a logged-in user, I want to be able to like poems as a way of showing my appreciation.
 
-**Estimated Size:** md (DS), md (DB), md (CC)
+**Estimated Size:** md (DS), md (DB), md (CC), md (TG)
 
 **Acceptance Criteria:**
 
