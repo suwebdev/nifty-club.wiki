@@ -1,6 +1,6 @@
 As a **PDG Poetry registered user**, I want the ability to **edit or remove a guest or registered users’ comment**, so that I can easily **remove spam or negative posts.**
 
-**Estimated Size:** md (DS), sm (DB), md (CC)
+**Estimated Size:** md (DS), sm (DB), md (CC), md (TG)
 
 **Acceptance Criteria:**
 
